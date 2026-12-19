@@ -5,7 +5,7 @@
 - ຊື່ແອັບ: Smart Translator
 - Package ID: com.smarttranslator.app
 - ເວີຊັ່ນ: 1.0.0
-- ແຫຼ່ງຂໍ້ມູນ: https://sites.google.com/view/smart-report/home
+- ແຫຼ່ງຂໍ້ມູນ: https://sites.google.com/view/smart-translator-malisa/home
 
 ## ວິທີສ້າງໄຟລ໌ .APK ອອນລາຍຟຣີຜ່ານ GitHub (ບໍ່ຕ້ອງລົງໂປຣແກຣມ)
 1. ສ້າງ Repository ໃໝ່ໃນ https://github.com

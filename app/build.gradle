@@ -11,7 +11,7 @@ android {
         applicationId "com.smarttranslator.app"
         minSdk 24
         targetSdk 34
-        versionCode 179766108
+        versionCode 179766158
         versionName "1.0.0"
     }
 

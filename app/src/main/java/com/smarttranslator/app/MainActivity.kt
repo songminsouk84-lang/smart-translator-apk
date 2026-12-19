@@ -36,7 +36,7 @@ class MainActivity : AppCompatActivity() {
     private lateinit var webView: WebView
     private lateinit var progressBar: ProgressBar
     private var splashOverlay: FrameLayout? = null
-    private val homeUrl = "https://sites.google.com/view/smart-report/home"
+    private val homeUrl = "https://sites.google.com/view/smart-translator-malisa/home"
 
     @SuppressLint("SetJavaScriptEnabled")
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -68,7 +68,7 @@ class MainActivity : AppCompatActivity() {
         
         // Custom Splash / Welcome Overlay with user's Background Image & Custom Texts
         splashOverlay = FrameLayout(this).apply {
-            setBackgroundColor(Color.parseColor("#9fc2f9"))
+            setBackgroundColor(Color.parseColor("#10b981"))
             
             val bgView = ImageView(this@MainActivity).apply {
                 setImageResource(R.drawable.app_bg)
@@ -109,7 +109,7 @@ class MainActivity : AppCompatActivity() {
             }
             contentBox.addView(iconView)
 
-            val titleText = "ແປພາສາ ອັດສິລິຍະ !"
+            val titleText = "ແປພາສາ ອັດສະລິຍະ!"
             if (titleText.isNotEmpty()) {
                 val titleView = TextView(this@MainActivity).apply {
                     text = titleText
@@ -135,7 +135,7 @@ class MainActivity : AppCompatActivity() {
 
             // Action Button configured by user (In-App WebView vs External Browser)
             val actionBtn = Button(this@MainActivity).apply {
-                text = "ກົດເຂົ້າລະບົບ ↗"
+                text = "ເຂົ້າສູ່ລະບົບ ↗"
                 setTextColor(Color.WHITE)
                 textSize = 14f
                 isAllCaps = false
@@ -224,7 +224,7 @@ class MainActivity : AppCompatActivity() {
                         <body style="font-family:sans-serif;display:flex;flex-direction:column;align-items:center;justify-content:center;height:100vh;margin:0;background:#0f172a;color:#fff;text-align:center;padding:24px;">
                             <h2 style="margin-bottom:8px;">ບໍ່ສາມາດເຊື່ອມຕໍ່ອິນເຕີເນັດໄດ້</h2>
                             <p style="color:#94a3b8;font-size:14px;">ກະລຸນາກວດສອບການເຊື່ອມຕໍ່ເນັດຂອງທ່ານ ແລ້ວລອງໃໝ່ອີກຄັ້ງ</p>
-                            <button onclick="window.location.href='$homeUrl'" style="margin-top:16px;padding:12px 24px;border:none;border-radius:12px;background:#9fc2f9;color:#fff;font-size:15px;font-weight:bold;">ລອງໂຫຼດໃໝ່</button>
+                            <button onclick="window.location.href='$homeUrl'" style="margin-top:16px;padding:12px 24px;border:none;border-radius:12px;background:#10b981;color:#fff;font-size:15px;font-weight:bold;">ລອງໂຫຼດໃໝ່</button>
                         </body>
                         </html>
                     """.trimIndent()
